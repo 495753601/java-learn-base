@@ -24,7 +24,7 @@ public abstract class Abstract_test1 {
     private String two;
 
     public final void getMassage(){
-        setMassage(3);
+//        setMassage(3);
         System.out.println(this.one);
         System.out.println(this.two);
     }
